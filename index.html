@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Huddle — Replica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --bg1: #6a3fb1; /* purple */
+            --bg2: #8d43c6; /* lighter purple */
+            --accent: #f37fcf; /* pink */
+            --teal: #072b2b;
+            --card-bg: #ffffff;
+        }
+        *{box-sizing:border-box}
+        html,body{height:100%;margin:0;font-family:Montserrat,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial}
+        body{
+            background: linear-gradient(135deg,var(--bg1) 0%, #7b47c0 25%, var(--bg2) 60%);
+            color: #fff;
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+        }
+
+        /* Centering hero */
+        .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:56px}
+        .container{max-width:1200px;width:100%;display:flex;gap:48px;align-items:center}
+
+        /* Left mockup area */
+        .mockup-wrap{flex:1;position:relative}
+        .window{
+            width:100%;max-width:680px;background:var(--card-bg);border-radius:12px;padding:28px 24px 48px;box-shadow:0 18px 40px rgba(0,0,0,0.25);
+            position:relative;overflow:hidden
+        }
+        .win-top{height:38px;background:#073033;border-radius:8px;margin:-18px -24px 14px;padding:6px 12px;display:flex;align-items:center;gap:12px}
+        .win-top .left{height:12px;background:rgba(255,255,255,0.12);width:180px;border-radius:8px}
+        .win-top .hamb{margin-left:auto;color:#fff;opacity:0.9}
+
+        .list-item{display:flex;gap:18px;align-items:flex-start;padding:12px 6px}
+        .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#ff8a80,#ff6ad5);flex:0 0 48px}
+        .line{height:10px;background:#e6eef3;border-radius:6px;margin-bottom:8px;width:65%}
+        .subline{height:9px;background:#e9f1f6;border-radius:6px;width:45%}
+
+        /* floating phone mockup */
+        .phone{
+            position:absolute;right:32px;bottom:54px;width:160px;background:var(--card-bg);border-radius:10px;padding:12px;box-shadow:0 20px 40px rgba(6,10,16,0.4);
+            transform:translateY(0);
+        }
+        .phone .top{height:28px;background:#073033;border-radius:6px;margin:-12px -12px 12px;padding:6px 8px}
+        .phone .avatar{width:28px;height:28px;border-radius:50%;flex:0 0 28px}
+        .phone .list-item{padding:6px 6px}
+
+        /* right content */
+        .copy{flex:0 0 420px;padding-top:30px}
+        .eyebrow{font-weight:700;opacity:0.95}
+        h1{font-size:44px;line-height:1.02;margin:8px 0 18px;font-weight:800}
+        p.lead{color:rgba(255,255,255,0.9);opacity:0.95;line-height:1.6}
+
+        .btn{
+            display:inline-block;margin-top:26px;padding:14px 34px;border-radius:28px;background:linear-gradient(180deg,#ff96d0,#f06fb3);color:white;font-weight:700;box-shadow:0 8px 20px rgba(240,111,179,0.25);border:none;cursor:pointer;text-decoration:none
+        }
+
+        .socials{position:absolute;right:40px;bottom:32px;display:flex;gap:18px}
+        .socials a{width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:2px solid rgba(255,255,255,0.25)}
+
+        /* decorative diamonds */
+        .diamond{position:absolute;width:48px;height:48px;background:linear-gradient(135deg,rgba(255,255,255,0.06),rgba(255,255,255,0.02));transform:rotate(45deg);border-radius:6px}
+        .diamond.small{width:20px;height:20px}
+        .d1{right:140px;top:80px}
+        .d2{right:60px;top:220px;opacity:0.9}
+        .d3{left:40%;top:18%}
+
+        /* responsive */
+        @media (max-width:980px){
+            .container{flex-direction:column;align-items:stretch}
+            .copy{order:2;padding:18px 6px}
+            .mockup-wrap{order:1}
+            .phone{position:relative;right:auto;bottom:auto;margin-top:18px}
+            h1{font-size:34px}
+        }
+    </style>
+</head>
+<body>
+<div class="hero">
+    <div class="container">
+        <div class="mockup-wrap">
+            <div class="window" aria-hidden="true">
+                <div class="win-top"><div class="left"></div><div class="hamb">☰</div></div>
+
+                <div style="padding:6px 12px 0">
+                    <div class="list-item"><div class="avatar" style="background:linear-gradient(135deg,#ff9a7a,#ff5dc0)"></div><div style="flex:1"><div class="line"></div><div class="subline"></div></div></div>
+                    <div class="list-item"><div class="avatar" style="background:linear-gradient(135deg,#38baf7,#4f67ff)"></div><div style="flex:1"><div class="line" style="width:75%"></div><div class="subline" style="width:55%"></div></div></div>
+                    <div class="list-item"><div class="avatar" style="background:linear-gradient(135deg,#b86cff,#ff7fb0)"></div><div style="flex:1"><div class="line" style="width:60%"></div><div class="subline" style="width:40%"></div></div></div>
+                </div>
+            </div>
+
+            <div class="phone" aria-hidden="true">
+                <div class="top"></div>
+                <div style="padding:4px">
+                    <div class="list-item"><div class="avatar" style="background:linear-gradient(135deg,#ff9a7a,#ff5dc0)"></div><div style="flex:1"><div class="line" style="width:80%"></div></div></div>
+                    <div class="list-item"><div class="avatar" style="background:linear-gradient(135deg,#38baf7,#4f67ff)"></div><div style="flex:1"><div class="line" style="width:60%"></div></div></div>
+                    <div class="list-item"><div class="avatar" style="background:linear-gradient(135deg,#b86cff,#ff7fb0)"></div><div style="flex:1"><div class="line" style="width:50%"></div></div></div>
+                    <div class="list-item"><div class="avatar" style="background:linear-gradient(135deg,#ffd28a,#ff7fb0)"></div><div style="flex:1"><div class="line" style="width:70%"></div></div></div>
+                </div>
+            </div>
+
+            <!-- decorative diamonds similar to the original -->
+            <div class="diamond d1"></div>
+            <div class="diamond d2"></div>
+            <div class="diamond d3 small"></div>
+        </div>
+
+        <div class="copy">
+            <div class="eyebrow">Build The Community</div>
+            <h1>Your Fans Will Love</h1>
+            <p class="lead">Huddle re-imagines the way we build communities. You have a voice, but so does your audience. Create connections with your users as you engage in genuine discussion.</p>
+            <a href="#" class="btn">Register</a>
+        </div>
+    </div>
+
+    <!-- socials positioned in the bottom-right like the original -->
+    <div class="socials">
+        <a href="#" aria-label="facebook">f</a>
+        <a href="#" aria-label="twitter">t</a>
+        <a href="#" aria-label="instagram">o</a>
+    </div>
+</div>
+</body>
+</html>
